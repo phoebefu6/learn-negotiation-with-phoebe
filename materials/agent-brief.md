@@ -74,7 +74,7 @@ paragraph, or drop a component to fit.
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not
   (above all: whether to make the first offer).
 - Citations in the exact form of the map's appendix; anything marked reported says "reported".
-- NEVER "draw" or "draws"; say the mechanism.
+- Describe chance in plain words; say the mechanism.
 - Default to the English word. Any Chinese term carries its English in brackets right after it,
   every occurrence (better: avoid Chinese terms; link the seam instead).
 - Titles, widget ids and class names must not collide with siblings. Your figure class/id prefix is
